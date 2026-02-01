@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ Exam App</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f4f4f4; }
+        .quiz-container { background: white; width: 90%; max-width: 500px; margin: 50px auto; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .question { font-size: 20px; margin-bottom: 20px; }
+        .option { display: block; background: #e7e7e7; margin: 10px 0; padding: 10px; cursor: pointer; border-radius: 5px; }
+        .option:hover { background: #ddd; }
+        #timer { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h2>অনলাইন পরীক্ষা</h2>
+    <div id="timer">সময় বাকি: 10:00</div>
+    <hr>
+    <div id="quiz">
+        <div class="question">১. বাংলাদেশের রাজধানী কোনটি?</div>
+        <div class="option" onclick="check(1)">ক) চট্টগ্রাম</div>
+        <div class="option" onclick="check(2)">খ) ঢাকা</div>
+        <div class="option" onclick="check(3)">গ) সিলেট</div>
+    </div>
+</div>
+
+<script>
+    // এখানে আপনার কুইজের লজিক থাকবে
+    function check(ans) {
+        if(ans === 2) alert("সঠিক উত্তর!");
+        else alert("ভুল উত্তর!");
+    }
+</script>
+
+</body>
+</html>
